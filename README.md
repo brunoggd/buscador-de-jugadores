@@ -46,3 +46,5 @@ Practicar JavaScript mediante el consumo de una API externa, trabajando con peti
 **Bruno González**
 
 Estudiante de la Tecnicatura Universitaria en Programación.
+
+[GitHub](https://github.com/brunoggd)
